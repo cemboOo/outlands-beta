@@ -1,6 +1,6 @@
 /* OUTLANDS service worker (hand-written). BUILD_ID is stamped at build time by vite.config.ts.
    All paths are relative to the SW scope, so the app works at "/" (dev) and under a sub-path (GitHub Pages). */
-const BUILD_ID = 'mxceqapm';
+const BUILD_ID = 'mxchwqyj';
 const CACHE = 'outlands-' + BUILD_ID;
 const BASE = new URL(self.registration ? self.registration.scope : './', self.location.href).pathname; // e.g. "/outlands-beta/"
 const SHELL = ['', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-32.png'].map((p) => BASE + p);
